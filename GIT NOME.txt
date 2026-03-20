@@ -1,0 +1,8 @@
+@echo off
+mkdir "Clara.Cristina.Botelho.de.Araujo"
+mkdir "Bianca.da.gama.silva"
+mkdir "anielly.de.moraes.dias"
+mkdir "bianca.carpin.de.sousa"
+
+echo "tarefa concluída, pressione enter para continuar"
+PAUSE
